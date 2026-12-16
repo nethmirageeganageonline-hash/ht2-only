@@ -15,10 +15,32 @@ jobs:
 
       - name: Fetch and filter
         run: |
-          curl -fsSL "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/v2ray-base64-US.txt" -o src.txt
-          base64 -d src.txt 2>/dev/null | tr -d '\r' | grep -Ei '^(hysteria2|hy2)://' > hy2-plain.txt || true
+          BASE="https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country"
+          URLS=""
+          for CC in US SG HK IN GB NL; do
+            URLS="$URLS $BASE/v2ray-base64-$CC.txt"
+          done
+          URLS="$URLS https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/filtered/subs/hysteria2.txt"
+
+          : > all-plain.txt
+          i=0
+          for U in $URLS; do
+            i=$((i+1))
+            if curl -fsSL "$U" -o "src-$i.txt"; then
+              if base64 -d "src-$i.txt" > "dec-$i.txt" 2>/dev/null; then
+                cat "dec-$i.txt" >> all-plain.txt
+              else
+                cat "src-$i.txt" >> all-plain.txt
+              fi
+              echo >> all-plain.txt
+            else
+              echo "Failed to fetch $U, skipping"
+            fi
+          done
+
+          tr -d '\r' < all-plain.txt | grep -Ei '^(hysteria2|hy2)://' | sort -u > hy2-plain.txt || true
           base64 -w 0 hy2-plain.txt > hy2-base64.txt
-          rm src.txt
+          rm -f src-*.txt dec-*.txt all-plain.txt
 
       - name: Commit if changed
         run: |
