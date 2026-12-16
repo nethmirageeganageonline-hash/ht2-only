@@ -1,7 +1,7 @@
 name: Update Hysteria2 list
 on:
   schedule:
-    - cron: "*/15 * * * *"   # every 15 minutes
+    - cron: "*/15 * * * *"
   workflow_dispatch:
 
 permissions:
@@ -86,8 +86,8 @@ jobs:
           for base, cc in configs.items():
               if cc is None:
                   cc = geo.get(host_of(base) or "", "XX")
-              out.append(f"{base}#hysteria2-{cc}")
-          out.sort(key=lambda s: (s.split("#")[1], s))
+              out.append(f"{base}#{cc}")
+          out.sort(key=lambda s: (s.split("#")[-1], s))
 
           plain = "\n".join(out)
           open("hy2-plain.txt", "w").write(plain + ("\n" if plain else ""))
