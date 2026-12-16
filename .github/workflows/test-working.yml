@@ -21,7 +21,7 @@ jobs:
       - name: Fetch all sources and rename
         run: |
           python3 - <<'PY'
-          import base64, json, re, time, urllib.request
+          import base64, json, re, time, urllib.request, urllib.parse
 
           BASE = "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country"
           SOURCES = [(f"{BASE}/v2ray-base64-{cc}.txt", cc) for cc in ["US", "SG", "HK", "IN", "GB", "NL"]]
@@ -56,6 +56,15 @@ jobs:
               m = re.search(r"@\[?([^\]/:?#]+)", u)
               return m.group(1) if m else None
 
+          def is_443(u):
+              try:
+                  host = urllib.parse.urlsplit(u).netloc.rpartition("@")[2]
+              except Exception:
+                  return False
+              m = re.search(r":([^:\]]*)$", host)
+              port = m.group(1) if m else ""
+              return port in ("", "443")
+
           configs = {}
           for url, cc in SOURCES:
               try:
@@ -68,7 +77,7 @@ jobs:
                   line = line.strip()
                   if re.match(r"(?i)^(hysteria2|hy2)://", line):
                       base = line.split("#")[0]
-                      if base not in configs:
+                      if is_443(base) and base not in configs:
                           configs[base] = cc
                           count += 1
               print(f"{count} new from {url}")
