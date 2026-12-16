@@ -1,7 +1,7 @@
 name: Update Hysteria2 list
 on:
   schedule:
-    - cron: "*/5 * * * *"   # every 5 minutes
+    - cron: "*/15 * * * *"   # every 15 minutes
   workflow_dispatch:
 
 permissions:
@@ -17,34 +17,83 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Fetch and filter
+      - name: Fetch, rename and filter
         run: |
-          BASE="https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country"
-          URLS=""
-          for CC in US SG HK IN GB NL; do
-            URLS="$URLS $BASE/v2ray-base64-$CC.txt"
-          done
-          URLS="$URLS https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/filtered/subs/hysteria2.txt"
+          python3 - <<'PY'
+          import base64, json, re, time, urllib.request
 
-          : > all-plain.txt
-          i=0
-          for U in $URLS; do
-            i=$((i+1))
-            if curl -fsSL "$U" -o "src-$i.txt"; then
-              if base64 -d "src-$i.txt" > "dec-$i.txt" 2>/dev/null; then
-                cat "dec-$i.txt" >> all-plain.txt
-              else
-                cat "src-$i.txt" >> all-plain.txt
-              fi
-              echo >> all-plain.txt
-            else
-              echo "Failed to fetch $U, skipping"
-            fi
-          done
+          BASE = "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country"
+          SOURCES = [(f"{BASE}/v2ray-base64-{cc}.txt", cc) for cc in ["US", "SG", "HK", "IN", "GB", "NL"]]
+          SOURCES.append((
+              "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/filtered/subs/hysteria2.txt",
+              None,
+          ))
 
-          tr -d '\r' < all-plain.txt | grep -Ei '^(hysteria2|hy2)://' | sort -u > hy2-plain.txt || true
-          base64 -w 0 hy2-plain.txt > hy2-base64.txt
-          rm -f src-*.txt dec-*.txt all-plain.txt
+          def fetch(url):
+              req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+              with urllib.request.urlopen(req, timeout=30) as r:
+                  return r.read().decode("utf-8", "ignore")
+
+          def decode(text):
+              t = text.strip()
+              if "://" in t:
+                  return t
+              try:
+                  t2 = "".join(t.split())
+                  t2 += "=" * (-len(t2) % 4)
+                  return base64.b64decode(t2).decode("utf-8", "ignore")
+              except Exception:
+                  return t
+
+          def host_of(u):
+              m = re.search(r"@\[?([^\]/:?#]+)", u)
+              return m.group(1) if m else None
+
+          configs = {}
+          for url, cc in SOURCES:
+              try:
+                  text = decode(fetch(url))
+              except Exception as e:
+                  print("Failed to fetch", url, e)
+                  continue
+              for line in text.replace("\r", "").split("\n"):
+                  line = line.strip()
+                  if re.match(r"(?i)^(hysteria2|hy2)://", line):
+                      base = line.split("#")[0]
+                      if base not in configs:
+                          configs[base] = cc
+
+          hosts = sorted({host_of(b) for b, c in configs.items() if c is None} - {None})
+          geo = {}
+          for i in range(0, len(hosts), 100):
+              chunk = hosts[i:i + 100]
+              try:
+                  req = urllib.request.Request(
+                      "http://ip-api.com/batch?fields=countryCode",
+                      data=json.dumps(chunk).encode(),
+                      headers={"Content-Type": "application/json"},
+                  )
+                  with urllib.request.urlopen(req, timeout=30) as r:
+                      results = json.loads(r.read())
+                  for host, item in zip(chunk, results):
+                      if item.get("countryCode"):
+                          geo[host] = item["countryCode"]
+              except Exception as e:
+                  print("Geo lookup failed", e)
+              time.sleep(5)
+
+          out = []
+          for base, cc in configs.items():
+              if cc is None:
+                  cc = geo.get(host_of(base) or "", "XX")
+              out.append(f"{base}#hysteria2-{cc}")
+          out.sort(key=lambda s: (s.split("#")[1], s))
+
+          plain = "\n".join(out)
+          open("hy2-plain.txt", "w").write(plain + ("\n" if plain else ""))
+          open("hy2-base64.txt", "w").write(base64.b64encode(plain.encode()).decode())
+          print("Total configs:", len(out))
+          PY
 
       - name: Commit if changed
         run: |
