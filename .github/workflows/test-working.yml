@@ -28,7 +28,7 @@ jobs:
 
           TOKEN = os.environ.get("IPINFO_TOKEN", "").strip()
           if not TOKEN:
-              print("WARNING: IPINFO_TOKEN is empty, unknown countries will be named XX")
+              print("WARNING: IPINFO_TOKEN is empty, using the fallback lookup only")
 
           BASE = "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country"
           SOURCES = [(f"{BASE}/v2ray-base64-{cc}.txt", cc) for cc in ["US", "SG", "HK", "IN", "GB", "NL"]]
@@ -106,12 +106,35 @@ jobs:
 
           hosts = sorted({host_of(b) for b, c in configs.items() if c is None} - {None})
           geo = {}
-          with ThreadPoolExecutor(max_workers=10) as ex:
-              for host, code in ex.map(lookup, hosts):
-                  if code:
-                      geo[host] = code
-          print(f"Country found for {len(geo)} / {len(hosts)} hosts")
-          print("Lookup errors:", ERRS)
+
+          if TOKEN:
+              with ThreadPoolExecutor(max_workers=10) as ex:
+                  for host, code in ex.map(lookup, hosts):
+                      if code:
+                          geo[host] = code
+              print(f"IPinfo found {len(geo)} / {len(hosts)} hosts")
+              print("Lookup errors:", ERRS)
+
+          missing = [h for h in hosts if h not in geo]
+          if missing:
+              print(f"Fallback lookup for {len(missing)} hosts")
+          for i in range(0, len(missing), 100):
+              chunk = missing[i:i + 100]
+              try:
+                  req = urllib.request.Request(
+                      "http://ip-api.com/batch?fields=countryCode",
+                      data=json.dumps(chunk).encode(),
+                      headers={"Content-Type": "application/json"},
+                  )
+                  with urllib.request.urlopen(req, timeout=30) as r:
+                      results = json.loads(r.read())
+                  for host, item in zip(chunk, results):
+                      if item.get("countryCode"):
+                          geo[host] = item["countryCode"]
+              except Exception as e:
+                  print("Fallback lookup failed", e)
+              time.sleep(5)
+          print(f"Country found for {len(geo)} / {len(hosts)} hosts (total)")
 
           out = []
           for base, cc in configs.items():
