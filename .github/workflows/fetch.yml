@@ -1,0 +1,25 @@
+name: Fetch Subscription
+
+on:
+  schedule:
+    - cron: '0 */6 * * *' # runs every 6 hours
+  workflow_dispatch:      # lets you run it manually
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Download text
+        run: curl -sSL https://www.ermao.net/sub/v2ray/ermao.net -o sub.txt
+
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add sub.txt
+          git diff --cached --quiet || git commit -m "Update sub.txt" && git push
