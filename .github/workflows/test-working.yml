@@ -34,7 +34,7 @@ jobs:
           SOURCES = [(f"{BASE}/v2ray-base64-{cc}.txt", cc) for cc in ["US", "SG", "HK", "IN", "GB", "NL"]]
 
           EXTRA = [
-              "https://raw.githubusercontent.com/nethmirageeganageonline-hash/ht2-only/main/sub.txt"
+              "https://raw.githubusercontent.com/nethmirageeganageonline-hash/ht2-only/main/sub.txt",
               "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/filtered/subs/hysteria2.txt",
               "https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/protocols/hysteria2.txt",
               "https://raw.githubusercontent.com/wiki/gfpcom/free-proxy-list/lists/hy2.txt",
