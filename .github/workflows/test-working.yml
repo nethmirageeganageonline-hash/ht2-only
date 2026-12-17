@@ -23,7 +23,12 @@ jobs:
           IPINFO_TOKEN: ${{ secrets.IPINFO_TOKEN }}
         run: |
           python3 - <<'PY'
-          import base64, json, re, time, urllib.request, urllib.parse
+          import base64, json, os, re, socket, time, urllib.request, urllib.parse
+          from concurrent.futures import ThreadPoolExecutor
+
+          TOKEN = os.environ.get("IPINFO_TOKEN", "")
+          if not TOKEN:
+              print("WARNING: IPINFO_TOKEN is empty, unknown countries will be named XX")
 
           BASE = "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country"
           SOURCES = [(f"{BASE}/v2ray-base64-{cc}.txt", cc) for cc in ["US", "SG", "HK", "IN", "GB", "NL"]]
@@ -67,6 +72,18 @@ jobs:
               port = m.group(1) if m else ""
               return port in ("", "443")
 
+          def lookup(host):
+              try:
+                  ip = socket.gethostbyname(host)
+                  req = urllib.request.Request(
+                      f"https://api.ipinfo.io/lite/{ip}?token={TOKEN}",
+                      headers={"User-Agent": "Mozilla/5.0"},
+                  )
+                  with urllib.request.urlopen(req, timeout=15) as r:
+                      return host, json.loads(r.read()).get("country_code")
+              except Exception:
+                  return host, None
+
           configs = {}
           for url, cc in SOURCES:
               try:
@@ -83,22 +100,6 @@ jobs:
                           configs[base] = cc
                           count += 1
               print(f"{count} new from {url}")
-
-                    import os, socket
-          from concurrent.futures import ThreadPoolExecutor
-          TOKEN = os.environ.get("IPINFO_TOKEN", "")
-
-          def lookup(host):
-              try:
-                  ip = socket.gethostbyname(host)
-                  req = urllib.request.Request(
-                      f"https://api.ipinfo.io/lite/{ip}?token={TOKEN}",
-                      headers={"User-Agent": "Mozilla/5.0"},
-                  )
-                  with urllib.request.urlopen(req, timeout=15) as r:
-                      return host, json.loads(r.read()).get("country_code")
-              except Exception:
-                  return host, None
 
           hosts = sorted({host_of(b) for b, c in configs.items() if c is None} - {None})
           geo = {}
