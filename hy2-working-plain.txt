@@ -1,5 +1,4 @@
 hy2://633bc3be486b646190661ac2387c150a@152.67.115.203:443?insecure=1&obfs=salamander&obfs-password=850a3fb1cd33a28f12d837578ae1a2e7&sni=www.bing.com#AU
-hy2://78a6a052-b09d-4004-b6f0-0afcf6dba8cd@179.236.128.5:443?sni=cli3495.de2-vk6.wcloud.su#DE
 hy2://8f8fff16-da19-4ad6-afe9-3d762806b15d@64.188.83.213:443?sni=roast.cloudapp.info#DE
 hy2://M2NbFywBXjS9Ova8SgqRrQkp@178.17.58.55:443?sni=de-tg.fastlanehosting.ru#DE
 hy2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@217.60.94.247:443?sni=dc1.evilnet.lat#DE
@@ -79,7 +78,6 @@ hy2://gf1:gfhysteria2024@66.94.121.46:443?insecure=1&sni=66.94.121.46#US
 hy2://8f8fff16-da19-4ad6-afe9-3d762806b15d@cdn.cloudapp.info:443?sni=cdn.cloudapp.info&security=tls&fm={}#XX
 hy2://8f8fff16-da19-4ad6-afe9-3d762806b15d@roast.cloudapp.info:443?security=tls&insecure=0&sni=roast.cloudapp.info#XX
 hy2://8f8fff16-da19-4ad6-afe9-3d762806b15d@timber.cloudapp.info:443?sni=timber.cloudapp.info&security=tls&fm={}#XX
-hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@vpn-de-002.fastervpn.world:443?insecure=1&sni=vpn-de-002.fastervpn.world#XX
 hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@vpn-hk-004.fastervpn.world:443?insecure=1&sni=vpn-hk-004.fastervpn.world#XX
 hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@vpn-tw-002.fastervpn.world:443/?insecure=1&sni=127.0.0.1#XX
 hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@vpn-tw-002.fastervpn.world:443?insecure=1&sni=t.me#XX
@@ -88,6 +86,7 @@ hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@vpn-tw-002.fastervpn.world:443?insecure=1&sni=www
 hy2://M2NbFywBXjS9Ova8SgqRrQkp@de-tg.fastlanehosting.ru:443?sni=de-tg.fastlanehosting.ru#XX
 hy2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@dc1.evilnet.lat:443?#XX
 hy2://d4ca9415f0eac7897472e1e5b86d2e96@promo.betust.net:443?insecure=1#XX
+hy2://qQe1z5kU8kN6SlKnDt9Ru3Qp@vpn-sg-001.fastervpn.world:443?insecure=1&sni=vpn-sg-001.fastervpn.world#XX
 hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@vpn-tw-002.fastervpn.world:443?insecure=1&sni=127.0.0.1#XX
 hysteria2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@dc1.evilnet.lat:443?#XX
 hysteria2://d4ca9415f0eac7897472e1e5b86d2e96@promo.betust.net:443?insecure=1#XX
