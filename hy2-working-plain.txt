@@ -33,6 +33,9 @@ hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@202.146.222.89:443?insecure=1&sni=https%25253a%25
 hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@202.146.222.89:443?insecure=1&sni=https%25253a%25252f%25252ft.me%25252fclashv8%25255cu0001f1e8%25255cu0001f1f3#HK
 hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@202.146.222.89:443?insecure=1&sni=vk.com#HK
 hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@202.146.222.89:443?insecure=1&sni=vk.com%2522#HK
+hy2://9df5fd4683520f3ca1b87bf140efd3e3@185.184.223.135:443?insecure=1#JP
+hy2://9df5fd4683520f3ca1b87bf140efd3e3@185.184.223.135:443?insecure=1&sni=185.184.223.135#JP
+hy2://9df5fd4683520f3ca1b87bf140efd3e3@185.184.223.135:443?insecure=1&sni=off#JP
 hy2://7e68e32f-8015-4f37-9082-70e8b0b58043@43.203.212.115:443?sni=www.bing.com&insecure=1#KR
 hy2://432a6c28-d3f3-4738-9324-a94141ae01f4@185.150.116.27:443?sni=hy-lt-443.w-mebel.pro#LT
 hy2://432a6c28-d3f3-4738-9324-a94141ae01f4@185.150.116.29:443?sni=hy-lt-443.w-mebel.pro#LT
@@ -63,7 +66,6 @@ hy2://432a6c28-d3f3-4738-9324-a94141ae01f4@84.32.96.37:443?sni=nl-vlh.w-mebel.pr
 hy2://432a6c28-d3f3-4738-9324-a94141ae01f4@84.32.96.5:443?sni=nl-vlh.w-mebel.pro#NL
 hy2://432a6c28-d3f3-4738-9324-a94141ae01f4@88.216.63.92:443?sni=nl-vlh.w-mebel.pro&fp=firefox&alpn=h3#NL
 hy2://432a6c28-d3f3-4738-9324-a94141ae01f4@88.216.63.93:443/?sni=nl-vlh.w-mebel.pro#NL
-hy2://57da3021-0e66-4f97-b774-c0c21ccd47e3@45.15.171.142:443?sni=nl-183-i7tc.oldertown.ru#NL
 hy2://9acefc01-f649-42f8-a09e-9d62414f140b@146.103.102.187:443?sni=docs.blog-forme.ru&path=%2f&allow_insecure=1#NL
 hy2://gf1:gfhysteria2024@5.129.235.85:443?insecure=1&sni=www.linux.com#NL
 hysteria2://9acefc01-f649-42f8-a09e-9d62414f140b@146.103.102.187:443?sni=docs.blog-forme.ru&path=%2f&allow_insecure=1#NL
