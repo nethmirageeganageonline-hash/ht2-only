@@ -110,7 +110,6 @@ hy2://432a6c28-d3f3-4738-9324-a94141ae01f4@84.32.54.151:443?sni=hy-us-102-154.w-
 hy2://432a6c28-d3f3-4738-9324-a94141ae01f4@84.32.54.174:443?sni=hy-us-102-154.w-mebel.pro#US
 hy2://432a6c28-d3f3-4738-9324-a94141ae01f4@84.32.61.195:443?sni=hy-us-102-154.w-mebel.pro#US
 hy2://432a6c28-d3f3-4738-9324-a94141ae01f4@84.32.61.204:443?sni=hy-us-102-154.w-mebel.pro#US
-hy2://432a6c28-d3f3-4738-9324-a94141ae01f4@88.216.57.137:443/?sni=hy-us-102-154.w-mebel.pro#US
 hy2://432a6c28-d3f3-4738-9324-a94141ae01f4@88.216.57.204:443?sni=hy-us-102-154.w-mebel.pro#US
 hy2://7afc60e328294e377a62701d4678e4d0@129.153.202.120:443?insecure=1&sni=www.bing.com#US
 hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@3.16.50.88:443?insecure=1&sni=off#US
