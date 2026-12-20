@@ -105,4 +105,5 @@ hy2://432a6c28-d3f3-4738-9324-a94141ae01f4@nl-vlh.w-mebel.pro:443?sni=nl-vlh.w-m
 hy2://432a6c28-d3f3-4738-9324-a94141ae01f4@us-vlh.w-mebel.pro:443?sni=hy-us-102-154.w-mebel.pro#XX
 hy2://78a6a052-b09d-4004-b6f0-0afcf6dba8cd@cli3495.de2-vk6.wcloud.su:443?sni=cli3495.de2-vk6.wcloud.su&fm={#XX
 hy2://M2NbFywBXjS9Ova8SgqRrQkp@de-tg.fastlanehosting.ru:443?sni=de-tg.fastlanehosting.ru#XX
+hy2://qQe1z5kU8kN6SlKnDt9Ru3Qp@vpn-sg-001.fastervpn.world:443?insecure=1&sni=vpn-sg-001.fastervpn.world#XX
 hysteria2://d4ca9415f0eac7897472e1e5b86d2e96@promo.betust.net:443?insecure=1#XX
