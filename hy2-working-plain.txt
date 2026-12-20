@@ -25,7 +25,6 @@ hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@202.146.222.29:443?insecure=1&sni=https%253a%252f
 hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@202.146.222.29:443?insecure=1&sni=https%3A%2F%2Ft.me%2Fwangcai2%C3%B4%C3%B8%CF%89%C3%B4%C3%B8%CF%89%C3%B4%C3%B8%CF%89%C3%B4%C3%B8%CF%89#HK
 hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@202.146.222.29:443?insecure=1&sni=https%3A%2F%2Ft.me%2Fwangcai2%EF%A3%BF%C3%BC%C3%A1%EF%A3%BF%C3%BC%C3%A1#HK
 hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@202.146.222.29:443?insecure=1&sni=https%3a%2f%2ft.me%2fwangcai2%d1%80%d2%b9%d2%af%d1%80%d2%b9%d2%af#HK
-hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@202.146.222.29:443?insecure=1&sni=www.bing.com#HK
 hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@202.146.222.54:443?insecure=1&sni=vpn-hk-004.fastervpn.world#HK
 hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@202.146.222.89:443?insecure=1&sni=https%25253a%25252f%25252ft.me%25252fclashv8%2525f0%25259f%252587%2525a8%2525f0%25259f%252587%2525b3#HK
 hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@202.146.222.89:443?insecure=1&sni=https%253a%252f%252ft.me%252fclashv8#HK
@@ -48,6 +47,7 @@ hysteria2://aa1277571258a76e3274aa6bb30e38aa@48.102.166.185:443?insecure=0&obfs=
 hysteria2://aa1277571258a76e3274aa6bb30e38aa@48.102.166.185:443?security=tls&obfs=salamander&obfs-password=da46afcd70aee39439c6bfdafa387235&insecure=0#SE
 hy2://432a6c28-d3f3-4738-9324-a94141ae01f4@84.32.23.108:443?sni=hy-direct-sg.w-mebel.pro&fp=firefox#SG
 hy2://432a6c28-d3f3-4738-9324-a94141ae01f4@84.32.23.110:443?sni=hy-direct-sg.w-mebel.pro&fp=firefox#SG
+hy2://432a6c28-d3f3-4738-9324-a94141ae01f4@84.32.23.111:443?sni=hy-direct-sg.w-mebel.pro&fp=firefox#SG
 hy2://432a6c28-d3f3-4738-9324-a94141ae01f4@84.32.23.134:443?sni=hy-direct-sg.w-mebel.pro&fp=firefox#SG
 hy2://432a6c28-d3f3-4738-9324-a94141ae01f4@84.32.23.147:443?sni=hy-direct-sg.w-mebel.pro&fp=firefox#SG
 hy2://432a6c28-d3f3-4738-9324-a94141ae01f4@84.32.23.148:443?sni=hy-direct-sg.w-mebel.pro&fp=firefox#SG
@@ -64,7 +64,6 @@ hy2://qQe1z5kU8kN6SlKnDt9Ru3Qp@18.143.172.78:443?insecure=1&sni=vpn-sg-001.faste
 hysteria2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?alpn=h3&sni=app.streamru30.net#SG
 hysteria2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?insecure=0&sni=app.streamru30.net#SG
 hysteria2://lcukeQcjj91y5esgo4RzHjczY4Dv4UJy@66.42.62.253:443?insecure=1&sni=www.cloudflare.com&obfs=salamander&obfs-password=DjFbPdJgVUbY3WtH3TgAn6T5Mkxqw6OY#SG
-hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@103.115.109.49:443?insecure=1&sni=103.115.109.49#TW
 hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@103.115.109.49:443?insecure=1&sni=https%2525253a%2525252f%2525252ft.me%2525252fwangcai2#TW
 hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@103.115.109.49:443?insecure=1&sni=https%253a%252f%252ft.me%252foneclickvpnkeys#TW
 hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@103.115.109.49:443?insecure=1&sni=https%3A%2F%2Ft.me%2Foneclickvpnkeys#TW
@@ -78,7 +77,6 @@ hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@103.115.109.49:443?insecure=1&sni=https%3A%
 hy2://2621ab20b7e37eedec887eb440063566@129.146.93.145:443?insecure=1&sni=www.bing.com#US
 hy2://432a6c28-d3f3-4738-9324-a94141ae01f4@84.32.129.104:443?sni=hy-us-102-154.w-mebel.pro&fp=firefox&alpn=h3#US
 hy2://432a6c28-d3f3-4738-9324-a94141ae01f4@84.32.129.92:443?sni=hy-us-102-154.w-mebel.pro&fp=firefox&alpn=h3#US
-hy2://432a6c28-d3f3-4738-9324-a94141ae01f4@88.216.57.137:443/?sni=hy-us-102-154.w-mebel.pro#US
 hy2://432a6c28-d3f3-4738-9324-a94141ae01f4@88.216.57.204:443/?sni=hy-us-102-154.w-mebel.pro#US
 hy2://7afc60e328294e377a62701d4678e4d0@129.153.202.120:443?insecure=1&sni=www.bing.com#US
 hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@3.16.50.88:443?insecure=1#US
@@ -86,13 +84,10 @@ hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@3.16.50.88:443?insecure=1&sni=off%2Cus#US
 hy2://a1af96a453698e684a4837a5112cb1b2@129.153.220.80:443?insecure=1&sni=www.bing.com#US
 hy2://gf1:gfhysteria2024@66.94.121.46:443?insecure=1&sni=66.94.121.46#US
 hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@vpn-hk-004.fastervpn.world:443?insecure=1&sni=vpn-hk-004.fastervpn.world#XX
-hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@vpn-tw-002.fastervpn.world:443/?insecure=1&sni=127.0.0.1#XX
 hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@vpn-tw-002.fastervpn.world:443?insecure=1&sni=127.0.0.1#XX
-hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@vpn-tw-002.fastervpn.world:443?insecure=1&sni=t.me#XX
 hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@vpn-tw-002.fastervpn.world:443?insecure=1&sni=vpn-tw-002.fastervpn.world%2525255cu0026insecure%2525253d1%2525255cu0026allowinsecure%2525253d1#XX
 hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@vpn-tw-002.fastervpn.world:443?insecure=1&sni=www.bing.com#XX
 hy2://M2NbFywBXjS9Ova8SgqRrQkp@de-tg.fastlanehosting.ru:443?insecure=1#XX
 hy2://d4ca9415f0eac7897472e1e5b86d2e96@promo.betust.net:443?insecure=1#XX
-hy2://qQe1z5kU8kN6SlKnDt9Ru3Qp@vpn-sg-001.fastervpn.world:443?insecure=1&sni=vpn-sg-001.fastervpn.world#XX
 hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@vpn-tw-002.fastervpn.world:443?insecure=1&sni=127.0.0.1#XX
 hysteria2://d4ca9415f0eac7897472e1e5b86d2e96@promo.betust.net:443?insecure=1#XX
