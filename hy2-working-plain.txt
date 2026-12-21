@@ -1,6 +1,5 @@
 hy2://5f9bc9fb-5e7b-46de-b745-b30ebdf2827d@213.178.141.155:443/?sni=postinghealth.nemoi-self.co.uk#AU
 hy2://633bc3be486b646190661ac2387c150a@152.67.115.203:443?insecure=1&obfs=salamander&obfs-password=850a3fb1cd33a28f12d837578ae1a2e7&sni=www.bing.com#AU
-hy2://M2NbFywBXjS9Ova8SgqRrQkp@178.17.58.55:443?sni=de-tg.fastlanehosting.ru#DE
 hy2://8294f130408299df8cab08c80bf6f819@24.233.8.109:443?insecure=1&obfs=salamander&obfs-password=c8827ab99e316c5bd414e21afa915ddf&sni=www.bing.com#HK
 hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@202.146.222.29:443/?insecure=1&sni=202.146.222.29#HK
 hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@202.146.222.29:443?insecure=1&sni=https%2525253a%2525252f%2525252ft.me%2525252fwangcai2%252525c3%252525b0%2525255cx9f%2525255cx87%252525c2%252525a8%252525c3%252525b0%2525255cx9f%2525255cx87%252525c2%252525b3#HK
