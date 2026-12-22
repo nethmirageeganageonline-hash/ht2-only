@@ -32,7 +32,6 @@ hysteria2://9acefc01-f649-42f8-a09e-9d62414f140b@146.103.102.187:443?sni=docs.bl
 hy2://gf1:gfhysteria2024@185.156.44.99:443?insecure=1&sni=css.rbxcdn.com#RO
 hy2://aa1277571258a76e3274aa6bb30e38aa@48.102.166.185:443?insecure=0&obfs=salamander&obfs-password=da46afcd70aee39439c6bfdafa387235#SE
 hy2://d4ca9415f0eac7897472e1e5b86d2e96@50.7.38.243:443?sni=promo.betust.net&path=%2f&allow_insecure=1#SE
-hysteria2://aa1277571258a76e3274aa6bb30e38aa@48.102.166.185:443/?obfs=salamander&obfs-password=da46afcd70aee39439c6bfdafa387235#SE
 hysteria2://aa1277571258a76e3274aa6bb30e38aa@48.102.166.185:443?insecure=0&obfs=salamander&obfs-password=da46afcd70aee39439c6bfdafa387235#SE
 hysteria2://aa1277571258a76e3274aa6bb30e38aa@48.102.166.185:443?security=tls&obfs=salamander&obfs-password=da46afcd70aee39439c6bfdafa387235&insecure=0#SE
 hysteria2://d4ca9415f0eac7897472e1e5b86d2e96@50.7.38.243:443?sni=promo.betust.net&path=%2f&allow_insecure=1#SE
