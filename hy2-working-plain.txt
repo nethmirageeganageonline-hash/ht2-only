@@ -32,7 +32,6 @@ hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@202.146.222.89:443?insecure=1&sni=https%3A%2F%2Ft
 hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@202.146.222.89:443?insecure=1&sni=vk.com#HK
 hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@202.146.222.89:443?insecure=1&sni=vk.com%2522#HK
 hy2://e45c8289-54d3-431f-9510-4bc14636862e@209.9.200.65:443?sni=www.78778m.cn&insecure=1#HK
-hy2://e45c8289-54d3-431f-9510-4bc14636862e@209.9.200.66:443?sni=www.78778m.cn&insecure=1#HK
 hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@202.146.222.29:443?insecure=1&sni=202.146.222.29#HK
 hy2://0c89122e-8757-4e76-bae2-c3b47d581b53@217.60.149.150:443?sni=in-hy2.static-s3.org&fp=firefox&alpn=h3#IN
 hy2://9df5fd4683520f3ca1b87bf140efd3e3@185.184.223.135:443?insecure=1#JP
