@@ -38,6 +38,7 @@ hy2://9df5fd4683520f3ca1b87bf140efd3e3@185.184.223.135:443?insecure=1#JP
 hy2://9df5fd4683520f3ca1b87bf140efd3e3@185.184.223.135:443?insecure=1&sni=185.184.223.135#JP
 hy2://9df5fd4683520f3ca1b87bf140efd3e3@185.184.223.135:443?insecure=1&sni=off#JP
 hy2://usqmqUKJFIlCmvkCNSY64L3k@8.209.247.109:443/?insecure=1&sni=bing.com#JP
+hy2://7e68e32f-8015-4f37-9082-70e8b0b58043@3.36.61.113:443?sni=www.bing.com&insecure=1#KR
 hy2://5d0499e9-bf19-4da4-ade2-05065f920421@50.7.177.156:443?sni=media.syn2.site&fp=firefox#NL
 hy2://9acefc01-f649-42f8-a09e-9d62414f140b@146.103.102.187:443?sni=docs.blog-forme.ru#NL
 hy2://gf1:gfhysteria2024@5.129.235.85:443?insecure=1&sni=www.linux.com#NL
