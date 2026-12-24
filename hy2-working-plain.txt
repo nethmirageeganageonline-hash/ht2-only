@@ -1,7 +1,6 @@
 hy2://633bc3be486b646190661ac2387c150a@152.67.115.203:443?insecure=1&obfs=salamander&obfs-password=850a3fb1cd33a28f12d837578ae1a2e7&sni=www.bing.com#AU
 hy2://M2NbFywBXjS9Ova8SgqRrQkp@178.17.58.55:443?sni=de-tg.fastlanehosting.ru#DE
 hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@13.36.234.11:443?insecure=1&sni=vpn-fr-001.fastervpn.world#FR
-hy2://1c34f8b9-7be0-49ed-a14d-c68ead03fd31@139.28.168.43:443?sni=hk.shtora-vpn.com#HK
 hy2://8294f130408299df8cab08c80bf6f819@24.233.8.109:443?insecure=1&obfs=salamander&obfs-password=c8827ab99e316c5bd414e21afa915ddf&sni=www.bing.com#HK
 hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@192.253.229.199:443?insecure=1&sni=vpn-hk-004.fastervpn.world#HK
 hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@202.146.222.29:443/?insecure=1&sni=202.146.222.29#HK
@@ -47,10 +46,10 @@ hy2://2621ab20b7e37eedec887eb440063566@129.146.93.145:443?insecure=1&sni=www.bin
 hy2://7afc60e328294e377a62701d4678e4d0@129.153.202.120:443?insecure=1&sni=www.bing.com#US
 hy2://SPlFI+LNK5Mc5%2FuuxM7qsg==@16.8.9.3:443?insecure=1&sni=www.bing.com#US
 hy2://gf1:gfhysteria2024@66.94.121.46:443?insecure=1&sni=66.94.121.46#US
-hy2://78a6a052-b09d-4004-b6f0-0afcf6dba8cd@cli3495.de2-vk6.wcloud.su:443?sni=cli3495.de2-vk6.wcloud.su#XX
 hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@vpn-hk-004.fastervpn.world:443?insecure=1&sni=vpn-hk-004.fastervpn.world#XX
 hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@vpn-tw-002.fastervpn.world:443/?insecure=1&sni=127.0.0.1#XX
 hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@vpn-tw-002.fastervpn.world:443?insecure=1&sni=vk.com#XX
 hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@vpn-tw-002.fastervpn.world:443?insecure=1&sni=vpn-tw-002.fastervpn.world%25255cu0026insecure%25253d1%25255cu0026allowinsecure%25253d1#XX
 hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@vpn-tw-002.fastervpn.world:443?insecure=1&sni=www.bing.com#XX
+hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@vpn-us-004.fastervpn.world:443?insecure=1&sni=vpn-us-004.fastervpn.world#XX
 hy2://M2NbFywBXjS9Ova8SgqRrQkp@de-tg.fastlanehosting.ru:443?sni=de-tg.fastlanehosting.ru#XX
