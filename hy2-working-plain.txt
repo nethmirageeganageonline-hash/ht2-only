@@ -27,7 +27,6 @@ hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@202.146.222.29:443?insecure=1&sni=https%3A%2F%2Ft
 hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@202.146.222.29:443?insecure=1&sni=https%3a%2f%2ft.me%2fwangcai2%d1%80%d2%b9%d2%af%d1%80%d2%b9%d2%af#HK
 hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@202.146.222.29:443?insecure=1&sni=https3a2f2ft.me2fwangcai2efa3bfc3bcc3a1#HK
 hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@202.146.222.29:443?insecure=1&sni=speedtest.tinkoff.ru#HK
-hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@202.146.222.54:443?insecure=1&sni=maps.google.com#HK
 hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@202.146.222.54:443?insecure=1&sni=vpn-hk-004.fastervpn.world#HK
 hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@202.146.222.89:443?insecure=1&sni=https%253a%252f%252ft.me%252fclashv8%25f0%259f%2587%25a8%25f0%259f%2587%25b3#HK
 hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@202.146.222.89:443?insecure=1&sni=https%3A%2F%2Ft.me%2Fclashv8#HK
@@ -35,7 +34,7 @@ hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@202.146.222.89:443?insecure=1&sni=vk.com#HK
 hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@202.146.222.89:443?insecure=1&sni=vk.com%22#HK
 hy2://9df5fd4683520f3ca1b87bf140efd3e3@185.184.223.135:443?insecure=1#JP
 hy2://9df5fd4683520f3ca1b87bf140efd3e3@185.184.223.135:443?insecure=1&sni=185.184.223.135#JP
-hy2://9df5fd4683520f3ca1b87bf140efd3e3@185.184.223.135:443?insecure=1&sni=bing.com#JP
+hy2://usqmqUKJFIlCmvkCNSY64L3k@8.209.247.109:443?insecure=1&sni=bing.com#JP
 hy2://e7884460-64ad-42d0-895d-119464e309b5@185.236.22.181:443?sni=media.embrofree.org#LV
 hy2://9acefc01-f649-42f8-a09e-9d62414f140b@146.103.102.187:443?sni=docs.blog-forme.ru#NL
 hy2://aa1277571258a76e3274aa6bb30e38aa@48.102.166.185:443?obfs=salamander&obfs-password=da46afcd70aee39439c6bfdafa387235#SE
